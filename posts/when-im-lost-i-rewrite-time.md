@@ -17,7 +17,7 @@ This is the first one. It's `time`, in Zig.
 
 I write other languages, so it wasn't the only choice. I picked Zig because it gives me a little more control and doesn't lecture me about it. Some languages feel like a strict teacher telling you to stay on the line. Zig lets me be a bit reckless, in my own way, and the result is usually smaller than I expected. It's also the odd one out, quiet next to all the noise around Rust, Java and Python. That's the whole reason.
 
-I'm on `0.18.0-dev.1710+77c8380a3`, built from source. Thinks are still moving, so this may not compile on your version.
+I'm on `0.18.0-dev.1710+77c8380a3`, built from source. Things are still moving, so this may not compile on your version.
 
 ## Control you can see
 
