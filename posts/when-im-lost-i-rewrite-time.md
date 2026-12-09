@@ -15,7 +15,7 @@ This is the first one. It's `time`, in Zig.
 
 ## Why Zig
 
-I write other languages, so it wasn't the only choice. I picked Zig because it gives me a little more control and doesn't lecture me about it. Some languages feel like a strict teacher telling you to stay on the line. Zig lets me be a bit reckless, in my own way, and the result is usually smaller than I expected. It's also the odd one out, quiet next to all the noise around Rust, Java and Python. That's the whole reason.
+I write other languages, so it wasn't the only choice. I picked Zig because it gives me a little more control and for a tool like this means everythiing . Also zig give a very fine grade control over compilation steps. That's the whole reason.
 
 I'm on `0.18.0-dev.1710+77c8380a3`, built from source. Things are still moving, so this may not compile on your version.
 
@@ -67,7 +67,7 @@ switch (term) {
 }
 ```
 
-I had never thought about that number before. Now I can't stop seeing it.
+I had never thought about that number before. Now I see 139 at a shell prompt and know exactly knows what happened.
 
 ## Mine, not GNU's
 
@@ -85,7 +85,7 @@ maxrss 2344 KB
 
 real 2.00
 user 0.00
-sys 0.00
+sys  0.00
 
 real 3.002 s
 user 0 us

@@ -2,7 +2,7 @@
 title: About
 ---
 
-I'm Soumyajit Bala. I'm in my third year of computer science at KIIT in Bhubaneswar, and most of my free time goes into command line tools, small runtimes and the occasional scraper or doing foss contribution, mostly in Go, Rust, Cpp, and and Java.
+I'm Soumyajit Bala. I'm in my third year of computer science at KIIT in Bhubaneswar, and most of my free time goes into command line tools, small runtimes and the occasional scraper or doing foss contribution, mostly in Go, Rust, C++, and Java.
 
 I read a lot of source code. If I use a tool every day, I usually end up in its repo sooner or later, and sometimes I rewrite a small version of it just to see how it's put together. This blog grew out of that habit. Every post here is one of those rewrites, kept small enough to finish in a day.
 
