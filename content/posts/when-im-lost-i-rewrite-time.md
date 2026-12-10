@@ -21,7 +21,7 @@ I'm on `0.18.0-dev.1710+77c8380a3`, built from source. Things are still moving, 
 
 ## Control you can see
 
-The build line lives at the top of the file, as a comment, so I never have to remember it:
+The build line lives here, so you never have to remember it:
 
 ```bash
 zig build-exe time.zig -O ReleaseSmall -fstrip -fsingle-threaded
