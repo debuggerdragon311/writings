@@ -1,7 +1,7 @@
 ---
-title: When I'm lost, I rewrite `time`
+title: When I'm lost, I rewrite `time` (Part 1)
 date: 2026-12-09
-tags: Zig, utils
+tags: zig, utils
 description: I thought the clock would be the hard part. It was the exit code.
 ---
 

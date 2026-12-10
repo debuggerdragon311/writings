@@ -219,7 +219,11 @@ img {
 
 .lede {
     font-size: 1.25rem;
-    margin: 0 0 3rem
+    margin: 0 0 2rem
+}
+
+.lede p:last-child {
+    margin-bottom: 0
 }
 
 ul.posts {
@@ -346,15 +350,80 @@ footer {
     padding-top: 1.25rem;
     border-top: 1px solid var(--rule);
     color: var(--mute);
-    font-size: .95rem;
+    font: .85rem/1.7 ui-monospace, "SF Mono", Menlo, Consolas, monospace
+}
+
+footer nav.foot {
     display: flex;
-    justify-content: space-between;
-    gap: 1rem;
-    flex-wrap: wrap
+    flex-wrap: wrap;
+    gap: .25rem 1.25rem;
+    margin: 0 0 .75rem
 }
 
 footer a {
     color: var(--mute)
+}
+
+footer a:hover {
+    color: var(--ink)
+}
+
+footer .gen {
+    margin: 0
+}
+
+.anchor {
+    margin-left: .45em;
+    color: var(--mute);
+    text-decoration: none;
+    font-weight: 400;
+    opacity: 0;
+    transition: opacity .12s
+}
+
+h2:hover .anchor,
+h3:hover .anchor,
+.anchor:focus-visible {
+    opacity: 1
+}
+
+@media (hover:none) {
+    .anchor {
+        opacity: .45
+    }
+}
+
+.post-nav {
+    margin-top: 3.5rem;
+    font-size: .95em
+}
+
+.pn {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-bottom: 1.25rem
+}
+
+.pn a {
+    color: var(--ink);
+    text-decoration: none;
+    line-height: 1.4
+}
+
+.pn a:hover {
+    color: var(--link)
+}
+
+.pn small {
+    display: block;
+    color: var(--mute);
+    font-size: .85em
+}
+
+.pn .newer {
+    grid-column: 2;
+    text-align: right
 }
 
 @media (max-width:34rem) {
@@ -380,7 +449,138 @@ footer a {
 }
 
 @media print {
-    button {
+
+    button,
+    .search,
+    footer nav.foot {
         display: none
     }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    @view-transition {
+        navigation: auto
+    }
+}
+
+.search {
+    margin: 0 0 1.5rem
+}
+
+.search input {
+    width: 100%;
+    font: .95rem ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    color: var(--ink);
+    background: var(--code);
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    padding: .6rem .8rem
+}
+
+.search input::placeholder {
+    color: var(--mute)
+}
+
+mark {
+    background: color-mix(in srgb, var(--link) 22%, transparent);
+    color: inherit;
+    border-radius: 2px;
+    padding: 0 .1em
+}
+
+.tags {
+    margin: .35rem 0 0;
+    font: .85rem/1.5 ui-monospace, "SF Mono", Menlo, Consolas, monospace
+}
+
+.tags a {
+    color: var(--mute);
+    text-decoration: none;
+    margin-right: .8rem
+}
+
+.tags a:hover {
+    color: var(--link)
+}
+
+.meta a {
+    color: inherit
+}
+
+.tag-list {
+    list-style: none;
+    margin: 0 0 2rem;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: .6rem
+}
+
+.tag-list li {
+    margin: 0
+}
+
+.tag-list a {
+    display: inline-block;
+    color: var(--ink);
+    text-decoration: none;
+    font: .95rem ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    padding: .2rem .65rem
+}
+
+.tag-list a:hover {
+    color: var(--link);
+    border-color: var(--link)
+}
+
+.tag-list span {
+    margin-left: .4em;
+    color: var(--mute);
+    font: .85rem ui-monospace, "SF Mono", Menlo, Consolas, monospace
+}
+
+.toc {
+    margin: 0 0 2rem;
+    font-size: .95em;
+    color: var(--mute)
+}
+
+.toc summary {
+    cursor: pointer
+}
+
+.toc ol {
+    margin: .5rem 0 0
+}
+
+pre[data-title] {
+    padding-top: 2.2rem
+}
+
+pre[data-title]::before {
+    content: attr(data-title);
+    position: absolute;
+    top: .5rem;
+    left: 1.1rem;
+    font: .78rem ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    color: var(--mute)
+}
+
+.table {
+    overflow-x: auto;
+    margin: 0 0 1.5rem
+}
+
+table {
+    border-collapse: collapse;
+    font-size: .95em
+}
+
+th,
+td {
+    text-align: left;
+    padding: .4rem 1.2rem .4rem 0;
+    border-bottom: 1px solid var(--rule)
 }

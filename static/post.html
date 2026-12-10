@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Moved</title>
+<script>
+  var p = new URLSearchParams(location.search).get("p");
+  location.replace(/^[\w-]+$/.test(p || "") ? "posts/" + p + "/" : "./");
+</script>
+<p><a href="./">This page moved.</a></p>
