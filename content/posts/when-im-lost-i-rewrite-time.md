@@ -15,7 +15,7 @@ This is the first one. It's `time`, in Zig.
 
 ## Why Zig
 
-I write other languages, so it wasn't the only choice. I picked Zig because it gives me a little more control and for a tool like this means everythiing . Also zig give a very fine grade control over compilation steps. That's the whole reason.
+I write other languages, so it wasn't the only choice. I picked Zig because it gives me a little more control and for a tool like this means everything . Also zig give a very fine grade control over compilation steps. That's the whole reason.
 
 I'm on `0.18.0-dev.1710+77c8380a3`, built from source. Things are still moving, so this may not compile on your version.
 
